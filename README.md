@@ -12,8 +12,8 @@ The primary aim was to create a Game of Life on a hexahedral mesh where each cel
 
 ### 🛠️ Implementation Details
 
-* **Language:** C++ [cite: 8]
-* **Parallelization:** MPI [cite: 20]
+* **Language:** C++ 
+* **Parallelization:** MPI 
 * **Boundary Conditions:** The boundaries consist of dead cells (simpler), which will always be zero.
 * **Communication:** Only **non-blocking communication** (`MPI_Isend` and `MPI_Irecv`) was used due to their advantages over blocking communication.
 * **Data Handling:** A vector (`local_matrix`) containing ghost rows was initialized.
