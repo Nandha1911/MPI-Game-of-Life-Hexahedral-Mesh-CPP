@@ -1,4 +1,5 @@
 🚀 Game of Life Simulation on Hexagonal Mesh (HPC Project)
+
 This repository contains the documentation for a High-Performance Computing (HPC) project focusing on Conway's Game of Life implemented on a non-standard hexahedral (hexagonal) mesh. The program was developed in C++.
 
 
