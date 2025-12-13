@@ -8,7 +8,7 @@ The simulation was parallelized using **Message Passing Interface (MPI)** to eva
 
 ### 🎯 Project Goal
 
-[cite_start]The primary aim was to create a Game of Life on a hexahedral mesh where each cell has **6 neighbors** instead of 9.
+The primary aim was to create a Game of Life on a hexahedral mesh where each cell has **6 neighbors** instead of 9.
 
 ### 🛠️ Implementation Details
 
